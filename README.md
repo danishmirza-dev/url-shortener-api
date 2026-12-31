@@ -29,8 +29,29 @@ A production-ready URL shortening and click-tracking REST API built with FastAPI
 
 ## Project Structure
 
-
-url_shortener_api/
+```text
+ecommerce_api/
+  - config/
+    - database.py
+    - redis_client.py
+  - models/
+    - url_model.py
+  - routes/
+    - url_routes.py
+  - schemas/
+    - url_schema.py
+  - services/
+    - url_service.py
+  - tests/
+    - test_shortener.py
+  - .env.example
+  - .gitignore
+  - Dockerfile
+  - README.md
+  - docker-compose.yml
+  - main.py
+  - requirements.txt
+```
 
 
 ## Redis Read-Through Caching
