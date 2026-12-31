@@ -1,6 +1,6 @@
 # URL Shortener & Click Analytics API
 
-A production-ready URL shortening and click-tracking REST API built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, read-through caching, per-IP rate limiting, and multi-container Docker deployment.
+A production-ready URL shortening and click-tracking REST API built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, read-through caching, per-IP rate limiting, isolated automated testing, Docker containerization, and production deployment on Render.
 
 ## Features
 
@@ -13,12 +13,15 @@ A production-ready URL shortening and click-tracking REST API built with FastAPI
 * Interactive OpenAPI / Swagger UI documentation (`/docs`)
 * Isolated automated test suite with `pytest`, in-memory SQLite, and `FakeRedis`
 * Multi-container orchestration with Docker and Docker Compose
+* Deployed PostgreSQL database on Neon and Redis store on Render
+* Production deployment with Uvicorn on Render
 
 ## Tech Stack
 
 * Python
 * FastAPI
 * PostgreSQL
+* Neon
 * Redis
 * SQLAlchemy ORM
 * Pydantic
@@ -26,6 +29,7 @@ A production-ready URL shortening and click-tracking REST API built with FastAPI
 * Uvicorn
 * Docker & Docker Compose
 * Pytest & HTTPX
+* Render
 
 ## Project Structure
 
@@ -44,6 +48,7 @@ ecommerce_api/
     - url_service.py
   - tests/
     - test_shortener.py
+  - .dockerignore
   - .env.example
   - .gitignore
   - Dockerfile
@@ -83,14 +88,16 @@ You can use Swagger UI to create short URLs, test redirects, and inspect click a
 
 The application uses PostgreSQL with SQLAlchmey ORM to persist short URL mappings, click counters, and UTC creation timestamps, paired with Redis for in-memory caching and rate limiting.
 
+The production PostgreSQL database is hosted on Neon, and the Redis instance is hosted on Render.
+
 ## Deployment
 
-The application is containerized using Docker and Docker Compose, orchestrating three isolated services (`web`, `db`, and `redis`) with healthchecks and persistent storage.
+The application is deployed on Render using Uvicorn and containerized locally using Docker and Docker Compose, orchestrating three isolated services (`web`, `db`, and `redis`) with healthchecks and persistent storage.
 
-Production start command;
+Production start command:
 
 ```bash
-uvicorn main:app --host 0.0.0.0 --port 8000
+uvicorn main:app --host 0.0.0.0 --port $PORT
 ```
 
 ## Running Locally
@@ -106,6 +113,10 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 2. Start all services with Docker Compose:
    ```bash
    docker compose up --build -d
+   ```
+3. To stop and remove containers:
+   ```bash
+   docker compose down
    ```
 
 * Manual Local Setup
