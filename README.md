@@ -142,6 +142,11 @@ Swagger Documentation: `http://localhost:8000/docs`
 python -m pytest -v
 ```
 
+## Live API
+
+* **Base URLl:** https://url-shortener-api-ac1u.onrender.com/
+* **Swagger Documentation:** https://url-shortener-api-ac1u.onrender.com/docs
+
 ## Author
 
 Danish Beg
