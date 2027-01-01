@@ -103,7 +103,7 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
 
 ## Running Locally
 
-* Using Docker Compose
+### Option 1: Using Docker Compose
 
 1. Clone the repository and create your environment file:
    ```bash
@@ -120,7 +120,7 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
    docker compose down
    ```
 
-* Manual Local Setup
+### Option 2: Manual Local Setup
 
 1. Clone the repository and create a virtual environment:
    ```bash
@@ -129,7 +129,7 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
    python3 -m venv venv
    ```
 
-Activate the virtual environment:
+2. Activate the virtual environment:
 
 - Windows:
   ```bash
@@ -141,12 +141,12 @@ Activate the virtual environment:
   source venv/bin/activate
   ```
 
-2. Install the dependencies:
+3. Install the dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Set the required environment variables:
+4. Set the required environment variables:
 
 - Linux / WSL:
   ```bash
@@ -160,7 +160,7 @@ Activate the virtual environment:
   $env:REDIS_URL="redis://localhost:6379/0"
   ```
 
-4. Run the application:
+5. Run the application:
    ```bash
    uvicorn main:app --reload
    ```
@@ -177,8 +177,8 @@ python -m pytest -v
 
 ## Live API
 
-* **Base URL:** https://url-shortener-api-ac1u.onrender.com/
-* **Swagger Documentation:** https://url-shortener-api-ac1u.onrender.com/docs
+* Open the deployed API: https://url-shortener-api-ac1u.onrender.com/
+* Swagger Documentation: https://url-shortener-api-ac1u.onrender.com/docs
 
 ## Author
 
