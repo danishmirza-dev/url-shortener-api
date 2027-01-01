@@ -1,6 +1,6 @@
 # URL Shortener & Click Analytics API
 
-A production-ready URL shortening and click-tracking REST API built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, read-through caching, per-IP rate limiting, isolated automated testing, Docker containerization, and production deployment on Render.
+Backend REST API for URL shortening and click analytics built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, read-through caching, per-IP rate limiting, isolated automated testing, Docker containerization, and production deployment on Render.
 
 ## Features
 
@@ -78,7 +78,7 @@ The `POST /shorten` endpoint is protected by a Redis fixed-window rate limiter:
 
 ## API Documentation
 
-Swagger documentation is avaialable at:
+Swagger documentation is available at:
 
 ```text
 /docs
