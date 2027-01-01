@@ -34,7 +34,7 @@ A production-ready URL shortening and click-tracking REST API built with FastAPI
 ## Project Structure
 
 ```text
-url-shortener-api/
+url_shortener_api/
   - config/
     - database.py
     - redis_client.py
@@ -65,7 +65,8 @@ The API uses a cache-aside pattern to minimize PostgreSQL read load during redir
 
 * Newly shortened URLs are immediately cached in Redis (`url:{short_code}`) with a `3600s` (1-hour) TTL.
 * Incoming `GET /{short_code}` requests check Redis first; on a cache hit, the target URL is resolved directly from memory without querying PostgreSQL.
-* On a cache miss, the service falls back to PostgreSQL, repopulates the Redis cache, increments the persistent click counter, and issues an `HTTP 307` redirect.
+* On a cache miss, the service falls back to PostgreSQL, repopulates the Redis cache.
+* Every valid `GET /{short_code}` redirects (both cache hits and cache misses) increments the persistent PostgreSQL click counter before issuing an `HTTP 307`      redirect.
 
 ## Rate Limiting
 
