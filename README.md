@@ -59,7 +59,7 @@ url-shortener-api/
 ```
 
 
-## Redis Read-Through Caching
+## Redis Cache-Aside Caching
 
 The API uses a cache-aside pattern to minimize PostgreSQL read load during redirects:
 
