@@ -1,6 +1,6 @@
 # URL Shortener & Click Analytics API
 
-Backend REST API for URL shortening and click analytics built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, read-through caching, per-IP rate limiting, isolated automated testing, Docker containerization, and production deployment on Render.
+Backend REST API for URL shortening and click analytics built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, cache-aside redirects, per-IP rate limiting, isolated automated testing, Docker Compose setup, and production deployment on Render.
 
 ## Features
 
