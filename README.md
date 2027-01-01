@@ -5,7 +5,7 @@ Backend REST API for URL shortening and click analytics built with FastAPI, Post
 ## Features
 
 * Base62 collision-checked short code generation (`POST /shorten`)
-* Redis read-through caching with 1-hour TTL for low-latency `307` redirects (`GET /{short_code}`)
+* Redis cache-aside caching with 1-hour TTL for low-latency `307` redirects (`GET /{short_code}`)
 * Redis fixed-window per-IP rate limiting (10 requests/minute, returning `HTTP 429`)
 * Persistent click analytics and UTC creation timestamps (`GET /analytics/{short_code}`)
 * PostgreSQL database with SQLAlchemy ORM
