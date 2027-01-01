@@ -1,6 +1,6 @@
 # URL Shortener & Click Analytics API
 
-Backend REST API for URL shortening and click analytics built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, cache-aside redirects, per-IP rate limiting, isolated automated testing, Docker Compose setup, and production deployment on Render.
+Backend REST API for URL shortening and click analytics built with FastAPI, PostgreSQL, and Redis, featuring Base62 short link generation, cache-aside redirects, per-IP rate limiting. Includes Swagger API documentation, isolated automated testing, Docker Compose setup, and production deployment on Render.
 
 ## Features
 
@@ -26,6 +26,7 @@ Backend REST API for URL shortening and click analytics built with FastAPI, Post
 * SQLAlchemy ORM
 * Pydantic
 * Psycopg (v3)
+* OpenAPI / Swagger UI
 * Uvicorn
 * Docker & Docker Compose
 * Pytest & HTTPX
@@ -178,7 +179,7 @@ python -m pytest -v
 ## Live API
 
 * Open the deployed API: https://url-shortener-api-ac1u.onrender.com/
-* Swagger Documentation: https://url-shortener-api-ac1u.onrender.com/docs
+* Swagger documentation: https://url-shortener-api-ac1u.onrender.com/docs
 
 ## Author
 
