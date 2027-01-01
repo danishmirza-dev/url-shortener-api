@@ -155,8 +155,8 @@ Activate the virtual environment:
 
 - Windows (PowerShell):
   ```bash
-  \$env:DATABASE_URL="your_postgresql_database_url"
-  \$env:REDIS_URL="redis://localhost:6379/0"
+  $env:DATABASE_URL="your_postgresql_database_url"
+  $env:REDIS_URL="redis://localhost:6379/0"
   ```
 
 4. Run the application:
