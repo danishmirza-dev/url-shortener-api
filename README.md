@@ -106,7 +106,7 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
 
 1. Clone the repository and create your environment file:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/danishmirza-dev/url-shortener-api.git
    cd url-shortener-api
    cp .env.example .env
    ```
@@ -123,7 +123,7 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
 
 1. Clone the repository and create a virtual environment:
    ```bash
-   git clone hhtps://github.com
+   git clone https://github.com/danishmirza-dev/url-shortener-api.git
    cd url-shortener-api
    python3 -m venv venv
    ```
@@ -176,7 +176,7 @@ python -m pytest -v
 
 ## Live API
 
-* **Base URLl:** https://url-shortener-api-ac1u.onrender.com/
+* **Base URL:** https://url-shortener-api-ac1u.onrender.com/
 * **Swagger Documentation:** https://url-shortener-api-ac1u.onrender.com/docs
 
 ## Author
